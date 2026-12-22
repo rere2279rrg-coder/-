@@ -1,0 +1,28 @@
+name: FPVTrainer
+options:
+  bundleIdPrefix: com.creator
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    IPHONEOS_DEPLOYMENT_TARGET: 16.0
+    TARGETED_DEVICE_FAMILY: "1,2"
+    PRODUCT_BUNDLE_IDENTIFIER: com.creator.fpvtrainer
+    INFOPLIST_KEY_CFBundleDisplayName: "FPV Trainer"
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  FPVTrainer:
+    type: application
+    platform: iOS
+    sources:
+      - path: FPVTrainer
+    settings:
+      base:
+        PRODUCT_NAME: FPVTrainer
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
